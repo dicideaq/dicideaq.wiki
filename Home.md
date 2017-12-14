@@ -1,3 +1,3 @@
-GTFO the dicideaq wiki!
+### GTFO of the dicideaq wiki!
 
 
